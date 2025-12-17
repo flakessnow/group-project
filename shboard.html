@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard | BOOKVERSE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>📚 BOOKVERSE</h2>
+
+    <!-- reloads dashboard -->
+    <a href="dashboard.html">🏠 Dashboard</a>
+
+    <!-- opens first book directly -->
+    <a href="#" onclick="openBook('fantasy')">📖 Read Book</a>
+
+    <!-- logout works -->
+    <a href="#" onclick="logout()">🚪 Logout</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <h2>Available Books</h2>
+
+ <div class="filter-bar">
+  <select id="genreFilter">
+    <option value="">All Genres</option>
+    <option>Fantasy</option>
+    <option>Science</option>
+    <option>Romance</option>
+    <option>Thriller</option>
+  </select>
+
+  <select id="ratingFilter">
+    <option value="0">All Ratings</option>
+    <option value="4">⭐ 4+</option>
+    <option value="5">⭐ 5</option>
+  </select>
+
+  <!-- APPLY BUTTON -->
+  <button onclick="filterBooks()">Apply</button>
+</div>
+
+
+   <section class="grid">
+
+  <!-- FANTASY -->
+  <div class="book-card" data-genre="Fantasy" data-rating="5"
+       onclick="openBook('fantasy')">
+    <img src="https://picsum.photos/400/400?10">
+    <h3>The Wizard’s Legacy</h3>
+    <p class="desc fantasy">
+      A tale of magic, ancient prophecies, and a young soul chosen by destiny.
+      Power is not inherited—it is earned through courage and sacrifice.
+    </p>
+  </div>
+
+  <!-- SCIENCE -->
+  <div class="book-card" data-genre="Science" data-rating="5"
+       onclick="openBook('science')">
+    <img src="https://picsum.photos/400/400?11">
+    <h3>Beyond Time and Space</h3>
+    <p class="desc science">
+      From black holes to the birth of the universe, this book explores reality
+      through logic, equations, and the relentless curiosity of the human mind.
+    </p>
+  </div>
+
+  <!-- ROMANCE -->
+  <div class="book-card" data-genre="Romance" data-rating="4"
+       onclick="openBook('romance')">
+    <img src="https://picsum.photos/400/400?12">
+    <h3>Hearts Across Seasons</h3>
+    <p class="desc romance">
+      Love does not arrive all at once—it grows quietly, through moments,
+      misunderstandings, distance, and the hope of finding each other again.
+    </p>
+  </div>
+
+  <!-- THRILLER -->
+  <div class="book-card" data-genre="Thriller" data-rating="5"
+       onclick="openBook('thriller')">
+    <img src="https://picsum.photos/400/400?13">
+    <h3>Shadows of the Unknown</h3>
+    <p class="desc thriller">
+      Every shadow hides a secret. Every step could be the last.
+      Truth is dangerous—and someone is always watching.
+    </p>
+  </div>
+
+</section>
+
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
